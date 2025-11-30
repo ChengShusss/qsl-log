@@ -1,0 +1,22 @@
+<svg width="200" height="160" viewBox="0 0 200 160" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="black" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+
+  <!-- WiFi Waves -->
+  <path d="M100 40
+           C120 40, 140 60, 140 60" />
+  <path d="M100 60
+           C118 60, 130 75, 130 75" />
+  <circle cx="115" cy="90" r="4" fill="black" />
+
+  <!-- Router Body -->
+  <rect x="40" y="95" width="120" height="35" rx="6" />
+
+  <!-- Indicator Lights -->
+  <circle cx="70" cy="112" r="4" />
+  <circle cx="90" cy="112" r="4" />
+  <circle cx="110" cy="112" r="4" />
+
+  <!-- Antenna -->
+  <line x1="150" y1="95" x2="150" y2="35" />
+  <circle cx="150" cy="30" r="5" fill="black" />
+
+</svg>
