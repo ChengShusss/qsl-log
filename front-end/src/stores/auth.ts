@@ -6,6 +6,8 @@ interface AuthState {
   refreshToken: string | null
   userId: number | null
   expiresAt: number | null
+  username: string | null
+  role: string | null
 }
 
 export const useAuthStore = defineStore('auth', () => {

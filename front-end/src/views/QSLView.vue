@@ -88,7 +88,7 @@ const handleDeleteRecord = async (recordId: number | undefined) => {
 </script>
 
 <template>
-  <div>
+  <div style="width: 100%; padding: 0;">
     <h1>QSL Records</h1>
 
     <div style="margin-bottom: 2rem;">
@@ -104,7 +104,7 @@ const handleDeleteRecord = async (recordId: number | undefined) => {
       Loading...
     </div>
 
-    <table v-else style="width: 100%; border-collapse: collapse;">
+    <table v-else style="width: 100%; border-collapse: collapse; table-layout: fixed;">
       <thead>
         <tr style="background-color: #f5f5f5;">
           <th style="padding: 1rem; text-align: left; border-bottom: 1px solid #ddd;">Call Sign</th>
